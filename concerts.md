@@ -411,10 +411,16 @@ My concerts timeline
 |Date|Bands|Tickets|
 |-|-|-|
 |09.12.26 | Oathbreaker | - |
+|04.02.27 | Enslaved | - |
+|13.02.27 | Elder | - |
 |22.02.27 | Baphy | - |
+|24.02.27 | Chat Pile | - |
+|07.03.27 | Rezn, Coltaine | - |
 |11.03.27 | Cult of Luna | - |
 |22.03.27 | Emma Ruth Rundle | [link](https://www.eventim.de/event/emma-ruth-rundle-these-killing-times-full-band-tour-2027-festsaal-kreuzberg-22064171/) |
+|11.04.27 | In Flames | - |
 |28.06.27 | NEUROSIS | [link](https://huxleysneuewelt.de/event/2027-06-28-neurosis) |
+|09.10.27 | Meshuggah | - |
 
 
 

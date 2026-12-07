@@ -410,7 +410,6 @@ My concerts timeline
 
 |Date|Bands|Tickets|
 |-|-|-|
-|09.12.26 | Oathbreaker | - |
 |04.02.27 | Enslaved | - |
 |13.02.27 | Elder | - |
 |22.02.27 | Baphy | - |

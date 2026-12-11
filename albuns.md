@@ -1,6 +1,6 @@
 # Albuns 
 
-### Total: 87
+### Total: 89
 
 [A.A. Williams](#aa-williams) •
 [Agalloch](#Agalloch) •
@@ -8,6 +8,7 @@
 [Alice in Chains](#Alice-in-Chains) •
 [Amenra](#Amenra) •
 [Amesoeurs](#Amesoeurs) •
+[Baroness](#Baroness) •
 [Coltaine](#Coltaine) •
 [Cradle of Filth](#Cradle-of-Filth) •
 [Der Weg einer Freiheit](#Der-Weg-einer-Freiheit) •
@@ -58,6 +59,7 @@
 * Of Stone, Wind, and Pillor
 * The Mantle
 * Ashes Against the Grain
+* Marrow of the Spirit
 * The Serpent & the Sphere
 
 ## Alcest
@@ -75,6 +77,10 @@
 ## Amesoeurs
 
 * Amesoeurs
+
+## Baroness
+
+* Yellow & Green
 
 ## Coltaine
 

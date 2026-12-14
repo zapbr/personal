@@ -1,6 +1,6 @@
 # Albuns 
 
-### Total: 89
+### Total: 91
 
 [A.A. Williams](#aa-williams) •
 [Agalloch](#Agalloch) •
@@ -14,6 +14,7 @@
 [Der Weg einer Freiheit](#Der-Weg-einer-Freiheit) •
 [Dio](#Dio) •
 [Dool](#Dool) •
+[Emma Ruth Rundle](#Emma-Ruth-Rundle) •
 [Faetooth](#Faetooth) •
 [Gaerea](#Gaerea) •
 [Heead Control System](#Head-Control-System) •
@@ -38,6 +39,7 @@
 [Rammstein](#Rammstein) •
 [Russian Circles](#Russian-Circles) •
 [Sepultura](#Sepultura) •
+[Sylvaine](#Sylvaine) •
 [Slipknot](#Slipknot) •
 [Theatre of Tragedy](#Theatre-of-Tragedy) •
 [Thou](#Thou) •
@@ -102,6 +104,10 @@
 
 * Here Now There Then
 * Shape of Fluidity
+
+## Emma Ruth Rundle
+
+* Marked for Death
 
 ## Faetooth
 
@@ -228,6 +234,10 @@
 ## Sepultura
 
 * Chaos A.D.
+
+## Sylvaine
+
+* Nova
 
 ## Slipknot
 
